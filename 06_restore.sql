@@ -8,7 +8,15 @@ REFERENCES Depo(depo_id)
 ON UPDATE CASCADE
 ON DELETE CASCADE;
 
-SELECT t.*
+SELECT
+    d.depo_id,
+    d.name,
+    t.depo_id AS track_depo_id,
+    t.track_number,
+    t.purpose,
+    t.track_length,
+    t.is_free,
+    t.is_electrified
 FROM Tracks t
 LEFT JOIN Depo d
     ON t.depo_id = d.depo_id
