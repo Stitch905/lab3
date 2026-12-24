@@ -1,6 +1,10 @@
 SELECT
     d.depo_id,
     d.name,
+    d.parking_spots,
+    d.repair_spots,
+    d.adres,
+    d.contact_phone,
     t.depo_id AS track_depo_id,
     t.track_number,
     t.purpose,
